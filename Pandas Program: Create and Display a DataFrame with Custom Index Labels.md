@@ -17,8 +17,24 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+```python
+import pandas as pd
+import numpy as np
+
+exam_data = {
+    'name': ['Anu', 'Ram', 'Ravi', 'Priya'],
+    'score': [15.5, 12.0, np.nan, 18.0],
+    'attempts': [1, 2, 3, 1],
+    'qualify': ['yes', 'no', 'no', 'yes']
+}
+
+labels = ['a', 'b', 'c', 'd']
+
+df = pd.DataFrame(exam_data, index=labels)
+print(df)
+```
 
 ## Output
-
+<img width="1917" height="580" alt="image" src="https://github.com/user-attachments/assets/5345f98d-4798-4c32-a5f4-edfd33a3a158" />
 ## Result
+Thus, the Python program to create and display a Pandas DataFrame from a dictionary with custom index labels was successfully executed.
